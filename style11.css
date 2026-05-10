@@ -1,0 +1,186 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+.page-container {
+    min-height: 100vh;
+    background: linear-gradient(
+      90deg,
+      #ac72a1 0.04%,
+      #684a67 53%,
+      #070e2a 99.97%
+    );
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+  }
+  
+  .logo {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #f5f5f5;
+    margin: 0;
+  }
+  
+  .navigation {
+    display: flex;
+    gap: 40px;
+  }
+  
+  .nav-link {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+  }
+  
+  .divider {
+    height: 3px;
+    background: white;
+    margin: 0;
+    border: none;
+    width: 100%;
+  }
+  
+  .content-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+  }
+  
+  .success-message {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: white;
+    max-width: 1200px;
+    line-height: 1.2;
+    text-align: center;
+    margin: 40px 0;
+  }
+  
+  .cta-button {
+    background: linear-gradient(90deg, #4776e6, #8e54e9);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    padding: 20px 40px;
+    border-radius: 41px;
+    cursor: pointer;
+    margin: 40px 0;
+    border: none;
+  }
+  
+  .footer {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+  }
+  
+  .social-section {
+    display: flex;
+    align-items: center;
+  }
+  
+  .social-text {
+    font-family: "Itim", sans-serif;
+    font-size: 24px;
+    color: white;
+    margin-right: 20px;
+    margin: 0;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .social-icon {
+    width: 47px;
+    height: 47px;
+    border-radius: 8px;
+  }
+  
+  .page-counter {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    background: black;
+    padding: 5px 15px;
+    border-radius: 12.5px;
+  }
+  
+  .counter-text {
+    font-family: "Itim", sans-serif;
+    font-size: 24px;
+    color: white;
+    margin-right: 5px;
+  }
+  
+  .counter-number {
+    font-family: "Irish Grover", cursive;
+    font-size: 24px;
+    color: white;
+  }
+  
+  @media (max-width: 991px) {
+    .logo {
+      font-size: 48px;
+    }
+  
+    .nav-link {
+      font-size: 24px;
+    }
+  
+    .success-message {
+      font-size: 36px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .header {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .logo {
+      font-size: 36px;
+    }
+  
+    .navigation {
+      display: none;
+    }
+  
+    .success-message {
+      font-size: 24px;
+    }
+  
+    .cta-button {
+      font-size: 18px;
+      padding: 15px 30px;
+    }
+  
+    .footer {
+      flex-direction: column;
+      gap: 20px;
+      text-align: center;
+    }
+  
+    .page-counter {
+      position: relative;
+      left: 0;
+      transform: none;
+      margin-top: 20px;
+    }
+  }

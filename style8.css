@@ -1,0 +1,274 @@
+:root {
+    --gradient-start: #ac72a1;
+    --gradient-middle: #684a67;
+    --gradient-end: #070e2a;
+    --form-bg: rgba(217, 217, 217, 0.1);
+    --white: #ffffff;
+    --black: #000000;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(
+      90deg,
+      var(--gradient-start) 0.04%,
+      var(--gradient-middle) 48.56%,
+      var(--gradient-end) 99.97%
+    );
+  }
+  
+  .page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Header Styles */
+  .main-header {
+    padding: 20px 0;
+  }
+  
+  .header-content {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .brand-name {
+    color: #f5f5f5;
+    font-size: 22px;
+    font-weight: 600;
+  }
+  
+  .nav-list {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+  
+  .nav-link {
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.3s;
+  }
+  
+  .nav-link:hover {
+    opacity: 0.8;
+  }
+  
+  .header-divider {
+    height: 2px;
+    background: var(--white);
+    margin-top: 3px;
+    
+  }
+  
+  /* Main Content Styles */
+  .main-content {
+    flex: 1;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  
+  .form-container {
+    background: var(--form-bg);
+    border: 1px solid var(--white);
+    border-radius: 55px;
+    padding: 15px;
+    width: 70%;
+    max-width: 1088px;
+    backdrop-filter: blur(38.57px);
+    top: 40px;
+    height: 40%;
+  
+  }
+  
+  .form-title {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 17px;
+  }
+  
+  .registration-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .form-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+  }
+  
+  .form-label {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 500;
+    min-width: 120px;
+  }
+  
+  .form-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--black);
+    padding: 5px 0;
+    color: var(--white);
+    font-size: 13px;
+    font-family: "Poppins", sans-serif;
+    right: 40px;
+  }
+  
+  .form-input::placeholder {
+    color: rgba(217, 217, 217, 0.5);
+  }
+  
+  .submit-button {
+    background: #006fff;
+    color: var(--white);
+    border: none;
+    border-radius: 24.5px;
+    padding: 15px 20px;
+    font-family: "Rockwell", serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: center;
+    transition: background-color 0.3s;
+  }
+  
+  .submit-button:hover {
+    background: #0056cc;
+  }
+  
+  /* Footer Styles */
+  .main-footer {
+    padding: 15px 30px;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  
+  .social-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .social-text {
+    color: var(--white);
+    font-family: "Itim", cursive;
+    font-size: 15px;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .social-link {
+    color: var(--white);
+    font-size: 18px;
+    text-decoration: none;
+    transition: opacity 0.3s;
+  }
+  
+  .social-link:hover {
+    opacity: 0.8;
+  }
+  
+  .pagination {
+    background: var(--black);
+    padding: 5px 20px;
+    border-radius: 12.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .page-text {
+    color: var(--white);
+    font-family: "Itim", cursive;
+    font-size: 18px;
+  }
+  
+  .page-number {
+    color: var(--white);
+    font-family: "Irish Grover", cursive;
+    font-size: 18px;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 991px) {
+    .nav-link {
+      font-size: 24px;
+    }
+  
+    .form-group {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .form-input {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .header-content {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .nav-list {
+      display: none;
+    }
+  
+    .footer-content {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .social-section {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .form-container {
+      padding: 20px;
+    }
+  
+    .form-title {
+      font-size: 28px;
+    }
+  }
+  
